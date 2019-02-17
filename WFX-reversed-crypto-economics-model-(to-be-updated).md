@@ -8,14 +8,16 @@ WOLF block reward stages : WFX reversed crypto economics model
 ------------------------------------------------------------------------------------------------------------------------
 note: as master node count grows the rewards time are less period per node.
 -upscale for nodes and miner- 51 possible masternodes 30 coins for masternodes 20 for miners (same as x16r pow for mn 1/3 added for miners). 
------    ----    -- --        ---       -----        ----            --------          -----         -
+--------------------------------------------------------------------------------------------------------------------------
     3. 40000  the next 20 thousand blocks we have increased amount of 10 (1/4 added)    
  50-------> (680,000 WFX are created in this period) possible (66) masternodes added total: 117
 ------------------------------------------------------------------------------------------------------------------------
    4. 100000 upscale point -- block reward has returned to 24 for miners more masternodes have been created and rewards have been added to scale up for this, 36 coins for nodes.
        60 ----> (3,600,000 WFX added) possible 240 masternodes
+--------------------------------------------------------------------------------------------------------------------------
    5.120000 scale up  for 20k blocks +10 short evening period more miners have joined scaled mn count has completed
-       70 ----> (1.2 million WFX added) 80 extra masternodes possible 
+       70 ----> (1.2 million WFX added) 80 extra masternodes possible
+-------------------------------------------------------------------------------------------------------------------------- 
   6. 240000 long period  over the next 120k blocks we see 60 coins to miners 90 for masternodes -- upscaled for growth
        150 ----> 18 million coins added (1,2000 possible masternodes)
 ----------------------------------------------------------------------------------------------------------
