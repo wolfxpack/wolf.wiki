@@ -19,7 +19,7 @@ note: as master node count grows the rewards time are less period per node.
        70 ----> (1.2 million WFX added) 80 extra masternodes possible
 -------------------------------------------------------------------------------------------------------------------------- 
   6. 240000 long period  over the next 120k blocks we see 60 coins to miners 90 for masternodes -- upscaled for growth
-       150 ----> 18 million coins added (1,2000 possible masternodes)
+       150 ----> 18 million coins added (1200 possible masternodes)
 ----------------------------------------------------------------------------------------------------------
 note:we expect only 50% of total coin in masternode count , roughly . Other WFX are used in trades and buying on goods marketplace & exchange
 -----------------------------------------------------------------------------------------------------------------------
