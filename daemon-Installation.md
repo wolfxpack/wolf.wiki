@@ -32,3 +32,6 @@ sudo apt-get install software-properties-common``
 ``cd src``
 
  ``./wolfd``
+
+
+![](https://i.imgur.com/xkrCO5L.png)
