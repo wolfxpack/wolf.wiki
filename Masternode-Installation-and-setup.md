@@ -1,4 +1,6 @@
-This is for a single masternode, on a Ubuntu 16.04 64bit vps. It will be controlled from the wallet on your local computer (Control wallet). The wallet on the the VPS (Remote wallet).
+![](https://i.imgur.com/xkrCO5L.png)
+
+This is for a single masternode, on a Ubuntu 16.04 64 bit vps. It will be controlled from the wallet on your local computer (Control wallet). The wallet on the the VPS (Remote wallet).
 
 
 ****First requirements:****
