@@ -32,7 +32,8 @@ Using the control wallet, enter the debug console (Tools > Debug console) and ty
 5
  Still on the main computer, go into the WOLFX data directory, by default in Windows it’ll be
 %Appdata%/Roaming/WOLFCore
-or Linux
+
+or Linux cd .wolfcore  
 ~
 
 6
@@ -52,7 +53,7 @@ Details on how can be found in the Wiki https://github.com/wolfxpack/wolf/wiki/d
 
 8
  Now on the masternodes, find the WOLFX data directory here.(Linux: ~/.WOLFCore)
-``cd .WOLFCore``
+``cd .wolfcore``
 
 9
  Open the Wolf.conf by typing 
