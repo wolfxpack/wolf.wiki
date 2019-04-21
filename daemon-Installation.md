@@ -31,7 +31,29 @@ sudo apt-get install software-properties-common``
 
 ``cd src``
 
- ``./wolfd``
+ ``./wolfd``  (Do below step before running ./wolfd or start stop with ./wolfd and then ./wolf-cli stop   then go to wolf.conf which will be in root directory cd .wolfcore 
 
+
+****Make sure to cd .wolfcore  and then nano wolf.conf****
+  
+rpcuser=randomusername
+
+rpcpassword=randompassword
+
+rpcallowip=127.0.0.1
+
+server=1
+
+daemon=1
+
+logtimestamps=1
+
+maxconnections=256
+
+masternode=1
+
+externalip=your unique public ip address
+
+masternodeprivkey=
 
 ![](https://i.imgur.com/xkrCO5L.png)
